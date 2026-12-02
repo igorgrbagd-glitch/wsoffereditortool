@@ -1,8 +1,8 @@
-version: 0.4.8
+version: 0.4.9
 files:
-  - url: Waifu-Shop-Offer-Editor-Setup-0.4.8.exe
-    sha512: 8WMOYhmj70ZIwctTgAx7D3NNWJgrRpkNXcqJP0QdQ9+veB7MwjADQwxKhpV1UpGxDkrsHz1tvzYbMMvZAC4yVg==
-    size: 81948289
-path: Waifu-Shop-Offer-Editor-Setup-0.4.8.exe
-sha512: 8WMOYhmj70ZIwctTgAx7D3NNWJgrRpkNXcqJP0QdQ9+veB7MwjADQwxKhpV1UpGxDkrsHz1tvzYbMMvZAC4yVg==
-releaseDate: '2026-11-25T09:57:35.767Z'
+  - url: Waifu-Shop-Offer-Editor-Setup-0.4.9.exe
+    sha512: BPv/t2RNtYFwNbEDHfsyw0F1OkkXFPdfzFWmc0PRjSBy71Szb0OXtUKY0yDA3ViLXJteCeqak7Bqacpik/usrQ==
+    size: 81955316
+path: Waifu-Shop-Offer-Editor-Setup-0.4.9.exe
+sha512: BPv/t2RNtYFwNbEDHfsyw0F1OkkXFPdfzFWmc0PRjSBy71Szb0OXtUKY0yDA3ViLXJteCeqak7Bqacpik/usrQ==
+releaseDate: '2026-12-02T12:49:43.995Z'
