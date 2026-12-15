@@ -1,16 +1,34 @@
 ### New
 
-#### Gacha
-- New Gacha > Summon Banners section for Repository/Gacha/Banner.json, with a preview of the new summon screen as a player sees it on a chosen date: the menu, the tabs of the banners live then, the featured girl with her animation and swirl, the title, the Bonus Chest gauge and the Pull x1 / x10 buttons. Click a tab in the preview to switch banners.
-- + New girl puts a girl on the main banner (Banner_02): pick her, when she starts and when she ends. Her run goes above the girls before her; the earlier girls stay. Everything else (rewards, chest, pity) is copied from the girl before her, and the dates start where the last girl ends.
-- + Rerun adds a rerun banner (Banner_02_<girl>) for a girl the same way, right after the other reruns, with their rewards copied (its info and Bonus Chest texts are yours to write in the localization sheet). Older reruns stay; a girl who had a rerun before gets Banner_02_<girl>_2.
-- The list keeps the live and upcoming banners on top in the game's tab order and moves expired banners to the bottom, under Expired. Nothing is deleted by itself: delete an expired banner, or an expired girl of Banner_02, with its ✕.
-- The right panel shows the banner, its dates, date line and featured girl. Drop rates, rewards, Bonus Chest, pity rewards and the window texts are under Advanced, closed by default.
-- Save checks the banners too: bad or overlapping dates, groups without weight or rewards, a missing chest reward, a featured girl who is not a customer, pity rewards that can never roll, a date line that does not match the dates and a missing drop rate text.
+#### Girl pack
+- New Girl pack button in the toolbar makes a girl's three packs (<Girl>_Pack_1, _2 and _3) in one go. Pick the girl and her two items; prices, gold, crystals, the label and the card order are copied from the last new girl's packs (or any girl's packs you pick).
+- Rerun makes a girl's packs again with the same items, as _RE (or _RE2, _RE3... when she has had a rerun), in her category.
+- The packs get new steamIds, names like "Grimhildr Pack 1", the category name as their label, her Flirt image and the dates that follow on from the copied packs. The girl keeps the position and size of her newest card.
+- The girl list also has new girls who are not in Customers.json yet, at the top.
 
 **How to use**
-1. In the sidebar, under Gacha, click Summon Banners.
-2. For the next new girl click + New girl; for a rerun click + Rerun.
-3. Pick the Girl, check the Start and End dates (they follow on from the last one) and click Add / Create. The preview jumps to her start date and shows her tab and art.
-4. When a banner has expired, delete it from the Expired part of the list with its ✕ (or a girl of Banner_02 with the ✕ on her row).
-5. Click Save.
+1. Click Girl pack in the toolbar.
+2. For a new girl, stay on New girl: pick the girl, then Item 1 and Item 2 (the blueprints of her packs). For a rerun, click Rerun and pick the girl.
+3. Pick the category (the first empty one is picked for you, e.g. Whipping Pack) or New category... and type its name.
+4. Check the start and end dates and the card background. The table at the bottom shows the three packs with their prices and rewards.
+5. Click Create 3 packs. The category opens with the new cards; Ctrl+Z undoes it all.
+6. A new girl starts at the default position: drag her into place on one card, then click Copy position and size to her other cards in the right panel.
+
+### Improved
+
+#### Orphan offers
+- Orphan offers can be dragged straight onto the shop preview on the right. The offer goes into the shown tab at the spot you drop it, marked by a line between the cards, and is selected so you can edit it right away. Dropping on a tab in the left panel still works and adds the offer at the end.
+
+**How to use**
+1. Click the shop tab you want to fill in the left panel.
+2. Open Orphan offers at the bottom of the left panel.
+3. Drag an offer from the list onto the shop preview. A line shows where it will go between the cards.
+4. Let go. The offer is placed there and opens in the right panel; Ctrl+Z undoes it.
+
+#### Card visuals
+- Copy position and size to her other cards (right panel, Visuals) gives the girl the same framing on every card in the tab that shows her.
+
+### Fixed
+
+#### Premium Daily Login Rewards
+- The Girl list now also has new girls who have their VN art but are not in Customers.json yet (like Grimhildr). They are at the top of the list, marked "not in Customers yet".
